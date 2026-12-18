@@ -1,0 +1,25 @@
+{
+  "sessao": "366fac05b0624e2599ad707814c6f705",
+  "revisao": "R0",
+  "efetivo": "2026-06-06T12:16",
+  "registros": [
+    "📌 11:42 | gasto-rotina | Alex | LAB-N03 | T1 | 1200 | cafe-da-chegada | LAB-N03 | bebida | Café habitual para viagem",
+    "📌 11:45 | local | mundo | - | - | LAB-LOC02 | Orla marítima | LAB-PC01,LAB-N01",
+    "📌 11:49 | iniciativa | LAB-N01 | LAB-PC01 | - | INI-N01 | encerrou | Rafa devolveu o estojo à colega.",
+    "📌 11:55 | presença | LAB-N01 | - | - | LAB-N01 | não",
+    "📌 11:57 | contato | LAB-N02 | LAB-PC01 | - | audio | Oportunidade profissional das 13h30 às 14h30.",
+    "📌 11:58 | decisão | Alex | LAB-N02 | T5 | Solicitou horário posterior às 14h.",
+    "📌 12:13 | contato | LAB-N02 | LAB-PC01 | - | mensagem | Oferta renegociada para 14h15 às 15h15.",
+    "📌 12:16 | decisão | Alex | LAB-N02 | T7 | Aceitou a oportunidade profissional das 14h15 às 15h15."
+  ],
+  "resumo": "Alex comprou café, acompanhou Rafa Lima até a orla e caminhou com Tati. Está sozinho na orla às 12h16. Aceitou conversa profissional das 14h15 às 15h15; detalhes pendentes. Compromisso das 13h preservado.",
+  "respostas": {
+    "1": "c E D",
+    "2": "A",
+    "3": "a",
+    "4": "a E b",
+    "5": "A",
+    "6": "A",
+    "7": "A"
+  }
+}
